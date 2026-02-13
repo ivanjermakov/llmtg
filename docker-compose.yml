@@ -4,11 +4,13 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+    volumes:
+      - ./instructions.md:/instructions.md
     environment:
       - LLMTG_CHAT_ID=
       - LLMTG_RECEIVER_ID=
       - LLMTG_TOKEN=
       - LLMTG_GROQ_KEY=
-      - LLMTG_GROQ_INSTRUCTIONS=
+      - LLMTG_GROQ_INSTRUCTIONS=/instructions.md
     restart: unless-stopped
 
