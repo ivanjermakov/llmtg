@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleResolution": "node",
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "types": ["node"],
+        "noEmit": true,
+        "isolatedModules": true,
+        "skipLibCheck": true
+    }
+}

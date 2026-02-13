@@ -1,0 +1,12 @@
+services:
+  llmtg:
+    container_name: llmtg
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - LLMTG_CHAT_ID=
+      - LLMTG_RECEIVER_ID=
+      - LLMTG_TOKEN=
+    restart: unless-stopped
+
