@@ -8,5 +8,7 @@ services:
       - LLMTG_CHAT_ID=
       - LLMTG_RECEIVER_ID=
       - LLMTG_TOKEN=
+      - LLMTG_GROQ_KEY=
+      - LLMTG_GROQ_INSTRUCTIONS=
     restart: unless-stopped
 
